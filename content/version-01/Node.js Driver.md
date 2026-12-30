@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Node.js Driver"
 group: MongoDB
 sorts: 67
-terms: query language
+terms: database
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Node.js Driver dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -132,4 +132,5 @@ Memerlukan Node.js dan paket `mongodb`.
 
 ## Reference
 
-- [W3Schools: Node.js Driver](https://www.w3schools.com/mongodb/mongodb_nodejs_connect_database.php)
+- W3Schools. (n.d.). *MongoDB Node.js database interaction*. https://www.w3schools.com/mongodb/mongodb_nodejs_connect_database.php
+
