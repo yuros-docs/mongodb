@@ -3,7 +3,7 @@ date: 2026-12-28 22:05:00 +0700
 title: "Aggregations – $addFields"
 group: MongoDB
 sorts: 59
-terms: programming
+terms: database 
 owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $addFields dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -87,4 +87,4 @@ Bentuk: `{ $addFields: { <field>: <expression> } }`. Nama lain: `$set`.
 
 ## Reference
 
-- [W3Schools: Aggregations – $addFields](https://www.w3schools.com/mongodb/mongodb_aggregations_addFields.php)
+- W3Schools. (n.d.). *MongoDB aggregation $addFields*. https://www.w3schools.com/mongodb/mongodb_aggregations_addFields.php
