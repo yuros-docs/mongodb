@@ -4,7 +4,7 @@ title: "Aggregations – $out"
 group: MongoDB
 sorts: 62
 terms: database
-owner: Agesti Rahmi Gusmita 
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $out dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,7 +23,9 @@ description: "Penjelasan Aggregations – $out dalam bahasa Indonesia beserta co
 
 ## Example
 
-### Code snippet 1: Kelompok properti
+### code snipet 1
+
+Kelompok properti
 
 ```js
 db.listingsAndReviews.aggregate([
@@ -35,7 +37,9 @@ db.listingsAndReviews.aggregate([
 ])
 ```
 
-### Code snippet 2: Menyimpan data tersaring
+### code snipet 2
+
+Menyimpan data tersaring
 
 ```js
 db.movies.aggregate([
@@ -44,7 +48,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 3: Menyimpan rekap
+### code snipet 3
+
+Menyimpan rekap
 
 ```js
 db.sales.aggregate([
@@ -53,7 +59,9 @@ db.sales.aggregate([
 ])
 ```
 
-### Code snippet 4: Ke database lain
+### code snipet 4
+
+Ke database lain
 
 ```js
 db.sales.aggregate([
@@ -61,7 +69,9 @@ db.sales.aggregate([
 ])
 ```
 
-### Code snippet 5: Membuat salinan tanpa field rahasia
+### code snipet 5
+
+Membuat salinan tanpa field rahasia
 
 ```js
 db.users.aggregate([
@@ -78,12 +88,10 @@ db.users.aggregate([
 
 Menulis hasil ke disk sebagai koleksi.
 
-## Specifications
-
+## Spesifications
 Bentuk: `{ $out: "koleksi" }` atau `{ $out: { db, coll } }`.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | mongosh | Bisa dijalankan langsung |
