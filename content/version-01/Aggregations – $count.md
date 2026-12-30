@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $count"
 group: MongoDB
 sorts: 60
-terms: programming
+terms: database 
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Aggregations – $count dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -90,4 +90,5 @@ Bentuk: `{ $count: "namaField" }`.
 
 ## Reference
 
-- [W3Schools: Aggregations – $count](https://www.w3schools.com/mongodb/mongodb_aggregations_count.php)
+- W3Schools. (n.d.). *MongoDB aggregation $count*. https://www.w3schools.com/mongodb/mongodb_aggregations_count.php
+
