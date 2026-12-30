@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $out"
 group: MongoDB
 sorts: 62
-terms: programming
+terms: database
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Aggregations – $out dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -92,4 +92,4 @@ Bentuk: `{ $out: "koleksi" }` atau `{ $out: { db, coll } }`.
 
 ## Reference
 
-- [W3Schools: Aggregations – $out](https://www.w3schools.com/mongodb/mongodb_aggregations_out.php)
+- W3Schools. (n.d.). *MongoDB aggregation $out*. https://www.w3schools.com/mongodb/mongodb_aggregations_out.php
