@@ -3,7 +3,7 @@ date: 2026-12-28 22:05:00 +0700
 title: "Validation"
 group: MongoDB
 sorts: 64
-terms: programming
+terms: query language
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Validation dalam bahasa Indonesia beserta contoh kode"
 ---
