@@ -3,7 +3,7 @@ date: 2026-12-28 22:05:00 +0700
 title: "Node.js Driver"
 group: MongoDB
 sorts: 67
-terms: programming
+terms: query language
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Node.js Driver dalam bahasa Indonesia beserta contoh kode"
 ---
