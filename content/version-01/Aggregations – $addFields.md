@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $addFields"
 group: MongoDB
 sorts: 59
-terms: database 
+terms: database
 owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $addFields dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -23,7 +23,9 @@ description: "Penjelasan Aggregations – $addFields dalam bahasa Indonesia bese
 
 ## Example
 
-### Code snippet 1: Rata-rata nilai
+### code snipet 1
+
+Rata-rata nilai
 
 ```js
 db.restaurants.aggregate([
@@ -33,7 +35,9 @@ db.restaurants.aggregate([
 ])
 ```
 
-### Code snippet 2: Perkalian dua field
+### code snipet 2
+
+Perkalian dua field
 
 ```js
 db.sales.aggregate([
@@ -41,7 +45,9 @@ db.sales.aggregate([
 ])
 ```
 
-### Code snippet 3: Menggabungkan teks
+### code snipet 3
+
+Menggabungkan teks
 
 ```js
 db.users.aggregate([
@@ -49,7 +55,9 @@ db.users.aggregate([
 ])
 ```
 
-### Code snippet 4: Field bersyarat
+### code snipet 4
+
+Field bersyarat
 
 ```js
 db.students.aggregate([
@@ -57,7 +65,9 @@ db.students.aggregate([
 ])
 ```
 
-### Code snippet 5: Menghitung isi array
+### code snipet 5
+
+Menghitung isi array
 
 ```js
 db.movies.aggregate([
@@ -73,12 +83,10 @@ Field turunan tetap bisa membocorkan data sensitif. Saring hasil dengan `$projec
 
 Field dihitung saat query dijalankan.
 
-## Specifications
-
+## Spesifications
 Bentuk: `{ $addFields: { <field>: <expression> } }`. Nama lain: `$set`.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | mongosh | Bisa dijalankan langsung |
