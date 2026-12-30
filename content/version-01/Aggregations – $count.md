@@ -3,8 +3,8 @@ date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $count"
 group: MongoDB
 sorts: 60
-terms: database 
-owner: Agesti Rahmi Gusmita 
+terms: database
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $count dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,7 +23,9 @@ description: "Penjelasan Aggregations – $count dalam bahasa Indonesia beserta 
 
 ## Example
 
-### Code snippet 1: Menghitung restoran Chinese
+### code snipet 1
+
+Menghitung restoran Chinese
 
 ```js
 db.restaurants.aggregate([
@@ -32,7 +34,9 @@ db.restaurants.aggregate([
 ])
 ```
 
-### Code snippet 2: Menghitung semua dokumen
+### code snipet 2
+
+Menghitung semua dokumen
 
 ```js
 db.movies.aggregate([
@@ -40,7 +44,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 3: Menghitung dengan rentang
+### code snipet 3
+
+Menghitung dengan rentang
 
 ```js
 db.movies.aggregate([
@@ -49,7 +55,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 4: Menghitung jumlah kelompok
+### code snipet 4
+
+Menghitung jumlah kelompok
 
 ```js
 db.restaurants.aggregate([
@@ -58,7 +66,9 @@ db.restaurants.aggregate([
 ])
 ```
 
-### Code snippet 5: Menghitung isi array
+### code snipet 5
+
+Menghitung isi array
 
 ```js
 db.movies.aggregate([
@@ -76,12 +86,10 @@ Jumlah data juga bisa termasuk informasi sensitif, jadi batasi aksesnya.
 
 Jika tidak ada dokumen yang masuk, `$count` tidak mengeluarkan dokumen apa pun.
 
-## Specifications
-
+## Spesifications
 Bentuk: `{ $count: "namaField" }`.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | mongosh | Bisa dijalankan langsung |
@@ -91,4 +99,3 @@ Bentuk: `{ $count: "namaField" }`.
 ## Reference
 
 - W3Schools. (n.d.). *MongoDB aggregation $count*. https://www.w3schools.com/mongodb/mongodb_aggregations_count.php
-
