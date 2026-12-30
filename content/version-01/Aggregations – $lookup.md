@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $lookup"
 group: MongoDB
 sorts: 61
-terms: programming
+terms:database
 owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $lookup dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -90,6 +90,6 @@ Hasil gabungan selalu berupa array.
 | MongoDB Atlas | Didukung |
 | Node.js Driver | Lewat `collection.aggregate()` |
 
-## Reference
+## Reference  
 
-- [W3Schools: Aggregations – $lookup](https://www.w3schools.com/mongodb/mongodb_aggregations_lookup.php)
+- W3Schools. (n.d.). *MongoDB aggregation $lookup*. https://www.w3schools.com/mongodb/mongodb_aggregations_lookup.php
