@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00  
 title: "Data API"
 group: MongoDB
 sorts: 65
-terms: programming
+terms: database
 owner: Agesti Rahmi Gusmita
 description: "Penjelasan Data API dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -122,5 +122,4 @@ Status: end-of-life.
 
 ## Reference
 
-- [W3Schools: Data API](https://www.w3schools.com/mongodb/mongodb_data_api.php)
-- [MongoDB](https://intercom-help.mongodb.com/en/articles/10507162-why-did-i-receive-the-mongodb-app-services-deprecation-email)
+- W3Schools. (n.d.). *MongoDB data API*. https://www.w3schools.com/mongodb/mongodb_data_api.php
