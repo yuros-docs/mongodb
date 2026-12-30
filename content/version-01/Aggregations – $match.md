@@ -3,8 +3,8 @@ date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $match"
 group: MongoDB
 sorts: 58
-terms: database 
-owner: Agesti Rahmi Gusmita 
+terms: database
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $match dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,7 +23,9 @@ description: "Penjelasan Aggregations – $match dalam bahasa Indonesia beserta 
 
 ## Example
 
-### Code snippet 1: Filter satu nilai
+### code snipet 1
+
+Filter satu nilai
 
 ```js
 db.listingsAndReviews.aggregate([
@@ -33,7 +35,9 @@ db.listingsAndReviews.aggregate([
 ])
 ```
 
-### Code snippet 2: Perbandingan angka
+### code snipet 2
+
+Perbandingan angka
 
 ```js
 db.movies.aggregate([
@@ -41,7 +45,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 3: Banyak pilihan dengan $in
+### code snipet 3
+
+Banyak pilihan dengan $in
 
 ```js
 db.restaurants.aggregate([
@@ -49,7 +55,9 @@ db.restaurants.aggregate([
 ])
 ```
 
-### Code snippet 4: Kondisi $or
+### code snipet 4
+
+Kondisi $or
 
 ```js
 db.movies.aggregate([
@@ -57,7 +65,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 5: Membandingkan dua field
+### code snipet 5
+
+Membandingkan dua field
 
 ```js
 db.sales.aggregate([
@@ -73,12 +83,10 @@ Jangan memasukkan input pengguna mentah ke filter, karena bisa terjadi NoSQL inj
 
 Dokumen disaring berdasarkan query. `$match` di awal pipeline bisa memanfaatkan index.
 
-## Specifications
-
+## Spesifications
 Bentuk: `{ $match: { <query> } }`.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | mongosh | Bisa dijalankan langsung |
