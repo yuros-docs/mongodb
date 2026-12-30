@@ -4,7 +4,7 @@ title: "Validation"
 group: MongoDB
 sorts: 64
 terms: database
-owner: Agesti Rahmi Gusmita 
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Validation dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,7 +23,9 @@ MongoDB secara bawaan tidak memaksa struktur dokumen. **Schema validation** mena
 
 ## Example
 
-### Code snippet 1: Koleksi posts
+### code snipet 1
+
+Koleksi posts
 
 ```js
 db.createCollection("posts", {
@@ -40,7 +42,9 @@ db.createCollection("posts", {
 })
 ```
 
-### Code snippet 2: Batas angka
+### code snipet 2
+
+Batas angka
 
 ```js
 db.createCollection("students", {
@@ -50,7 +54,9 @@ db.createCollection("students", {
 })
 ```
 
-### Code snippet 3: Pilihan terbatas
+### code snipet 3
+
+Pilihan terbatas
 
 ```js
 db.createCollection("orders", {
@@ -60,7 +66,9 @@ db.createCollection("orders", {
 })
 ```
 
-### Code snippet 4: Menambah aturan ke koleksi lama
+### code snipet 4
+
+Menambah aturan ke koleksi lama
 
 ```js
 db.runCommand({
@@ -70,7 +78,9 @@ db.runCommand({
 })
 ```
 
-### Code snippet 5: Hanya memberi peringatan
+### code snipet 5
+
+Hanya memberi peringatan
 
 ```js
 db.runCommand({
@@ -87,12 +97,10 @@ Validasi di database melengkapi, bukan menggantikan, validasi di aplikasi.
 
 Aturan diperiksa saat insert dan update.
 
-## Specifications
-
+## Spesifications
 Memakai sebagian standar JSON Schema.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | mongosh | Didukung |
@@ -102,4 +110,3 @@ Memakai sebagian standar JSON Schema.
 ## Reference
 
 - W3Schools. (n.d.). *MongoDB schema validation*. https://www.w3schools.com/mongodb/mongodb_schema_validation.php
-
