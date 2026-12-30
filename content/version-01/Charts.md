@@ -3,8 +3,8 @@ date: 2026-12-28T22:05:00+07:00
 title: "Charts"
 group: MongoDB
 sorts: 68
-terms: database 
-owner: Agesti Rahmi Gusmita 
+terms: database
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Charts dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,7 +23,9 @@ description: "Penjelasan Charts dalam bahasa Indonesia beserta contoh kode"
 
 ## Example
 
-### Code snippet 1: Data jumlah film per tahun
+### code snipet 1
+
+Data jumlah film per tahun
 
 ```js
 db.movies.aggregate([
@@ -32,7 +34,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 2: Data film per genre
+### code snipet 2
+
+Data film per genre
 
 ```js
 db.movies.aggregate([
@@ -42,7 +46,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 3: Data rata-rata rating
+### code snipet 3
+
+Data rata-rata rating
 
 ```js
 db.movies.aggregate([
@@ -51,7 +57,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 4: Menyematkan grafik
+### code snipet 4
+
+Menyematkan grafik
 
 ```js
 import ChartsEmbedSDK from "@mongodb-js/charts-embed-dom";
@@ -61,7 +69,9 @@ const chart = sdk.createChart({ chartId: "<CHART_ID>" });
 await chart.render(document.getElementById("grafik"));
 ```
 
-### Code snippet 5: Memfilter grafik tersemat
+### code snipet 5
+
+Memfilter grafik tersemat
 
 ```js
 await chart.setFilter({ year: { $gte: 2000 } });
@@ -76,12 +86,10 @@ Atur izin sebelum membagikan atau menyematkan dashboard.
 
 Grafik dibuat dari data koleksi. Contoh: sumbu jumlah memakai agregasi COUNT.
 
-## Specifications
-
+## Spesifications
 Layanan di MongoDB Atlas.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | MongoDB Atlas | Didukung |
