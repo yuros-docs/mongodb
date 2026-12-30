@@ -1,10 +1,10 @@
 ---
-date:2026-12-28T22:05:00+07:00
+date: 2026-12-28T22:05:00+07:00
 title: "Drivers"
 group: MongoDB
 sorts: 66
-terms:  database
-owner: Agesti Rahmi Gusmita 
+terms: database
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Drivers dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,14 +23,18 @@ description: "Penjelasan Drivers dalam bahasa Indonesia beserta contoh kode"
 
 ## Example
 
-### Code snippet 1: Node.js
+### code snipet 1
+
+Node.js
 
 ```js
 const { MongoClient } = require("mongodb");
 const client = new MongoClient(process.env.MONGODB_URI);
 ```
 
-### Code snippet 2: Python
+### code snipet 2
+
+Python
 
 ```python
 import os
@@ -40,7 +44,9 @@ client = MongoClient(os.environ["MONGODB_URI"])
 print(client.sample_mflix.movies.find_one())
 ```
 
-### Code snippet 3: Java
+### code snipet 3
+
+Java
 
 ```java
 try (MongoClient client = MongoClients.create(System.getenv("MONGODB_URI"))) {
@@ -49,7 +55,9 @@ try (MongoClient client = MongoClients.create(System.getenv("MONGODB_URI"))) {
 }
 ```
 
-### Code snippet 4: PHP
+### code snipet 4
+
+PHP
 
 ```php
 <?php
@@ -58,7 +66,9 @@ $client = new MongoDB\Client(getenv("MONGODB_URI"));
 $movie = $client->sample_mflix->movies->findOne();
 ```
 
-### Code snippet 5: C#
+### code snipet 5
+
+C#
 
 ```csharp
 using MongoDB.Bson;
@@ -77,12 +87,10 @@ Jangan menulis username dan password langsung di kode.
 
 Driver menerjemahkan perintah bahasa pemrograman ke operasi MongoDB.
 
-## Specifications
-
+## Spesifications
 Pilih versi driver yang cocok dengan versi server.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | MongoDB Atlas | Didukung lewat connection string |
