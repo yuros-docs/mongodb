@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Validation"
 group: MongoDB
 sorts: 64
-terms: query language
+terms: database
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Validation dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -101,4 +101,5 @@ Memakai sebagian standar JSON Schema.
 
 ## Reference
 
-- [W3Schools: Validation](https://www.w3schools.com/mongodb/mongodb_schema_validation.php)
+- W3Schools. (n.d.). *MongoDB schema validation*. https://www.w3schools.com/mongodb/mongodb_schema_validation.php
+
