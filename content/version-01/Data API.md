@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T22:05:00+07:00  
+date: 2026-12-28T22:05:00+07:00
 title: "Data API"
 group: MongoDB
 sorts: 65
@@ -25,7 +25,9 @@ description: "Penjelasan Data API dalam bahasa Indonesia beserta contoh kode"
 
 ## Example
 
-### Code snippet 1: findOne (historis)
+### code snipet 1
+
+findOne (historis)
 
 ```bash
 curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoint/data/v1/action/findOne" \
@@ -39,7 +41,9 @@ curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoi
   }'
 ```
 
-### Code snippet 2: insertOne (historis)
+### code snipet 2
+
+insertOne (historis)
 
 ```bash
 curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoint/data/v1/action/insertOne" \
@@ -53,7 +57,9 @@ curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoi
   }'
 ```
 
-### Code snippet 3: updateOne (historis)
+### code snipet 3
+
+updateOne (historis)
 
 ```bash
 curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoint/data/v1/action/updateOne" \
@@ -68,7 +74,9 @@ curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoi
   }'
 ```
 
-### Code snippet 4: deleteOne (historis)
+### code snipet 4
+
+deleteOne (historis)
 
 ```bash
 curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoint/data/v1/action/deleteOne" \
@@ -82,7 +90,9 @@ curl --location --request POST "https://data.mongodb-api.com/app/<APP_ID>/endpoi
   }'
 ```
 
-### Code snippet 5: Pengganti: API sendiri dengan Express
+### code snipet 5
+
+Pengganti: API sendiri dengan Express
 
 ```js
 const express = require("express");
@@ -108,12 +118,10 @@ API key dan connection string harus disimpan di environment variable, tidak di k
 
 Setiap operasi adalah request `POST` dengan body JSON.
 
-## Specifications
-
+## Spesifications
 Status: end-of-life.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | Data API | Tidak tersedia sejak 30 September 2025 |
@@ -123,3 +131,4 @@ Status: end-of-life.
 ## Reference
 
 - W3Schools. (n.d.). *MongoDB data API*. https://www.w3schools.com/mongodb/mongodb_data_api.php
+- MongoDB. (n.d.). *Why did I receive the MongoDB App Services deprecation email?* https://intercom-help.mongodb.com/en/articles/10507162-why-did-i-receive-the-mongodb-app-services-deprecation-email
