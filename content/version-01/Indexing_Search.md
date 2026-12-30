@@ -23,7 +23,9 @@ description: "Penjelasan Indexing/Search dalam bahasa Indonesia beserta contoh k
 
 ## Example
 
-### Code snippet 1: Pencarian teks dengan $search
+### code snipet 1
+
+Pencarian teks dengan $search
 
 ```js
 db.movies.aggregate([
@@ -32,7 +34,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 2: Toleransi salah ketik
+### code snipet 2
+
+Toleransi salah ketik
 
 ```js
 db.movies.aggregate([
@@ -40,19 +44,25 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 3: Index satu field
+### code snipet 3
+
+Index satu field
 
 ```js
 db.movies.createIndex({ year: 1 })
 ```
 
-### Code snippet 4: Index gabungan
+### code snipet 4
+
+Index gabungan
 
 ```js
 db.movies.createIndex({ genres: 1, year: -1 })
 ```
 
-### Code snippet 5: Text index bawaan
+### code snipet 5
+
+Text index bawaan
 
 ```js
 db.articles.createIndex({ judul: "text" })
@@ -67,12 +77,10 @@ Batasi field yang diindeks untuk pencarian dan ditampilkan ke pengguna.
 
 `$search` harus menjadi tahap pertama. Index mempercepat baca tetapi menambah beban tulis.
 
-## Specifications
-
+## Spesifications
 `$search` memakai search index, berbeda dengan index biasa.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | MongoDB Atlas | Mendukung `$search` |
@@ -82,4 +90,3 @@ Batasi field yang diindeks untuk pencarian dan ditampilkan ke pengguna.
 ## Reference
 
 - W3Schools. (n.d.). *MongoDB indexing & search*. https://www.w3schools.com/mongodb/mongodb_indexing_search.php
-
