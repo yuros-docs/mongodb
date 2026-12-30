@@ -3,7 +3,7 @@ date: 2026-12-28T22:05:00+07:00
 title: "Aggregations – $lookup"
 group: MongoDB
 sorts: 61
-terms:database
+terms: database
 owner: Agesti Rahmi Gusmita
 description: "Penjelasan Aggregations – $lookup dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -23,7 +23,9 @@ description: "Penjelasan Aggregations – $lookup dalam bahasa Indonesia beserta
 
 ## Example
 
-### Code snippet 1: Komentar dengan data film
+### code snipet 1
+
+Komentar dengan data film
 
 ```js
 db.comments.aggregate([
@@ -32,7 +34,9 @@ db.comments.aggregate([
 ])
 ```
 
-### Code snippet 2: Pesanan dengan pelanggan
+### code snipet 2
+
+Pesanan dengan pelanggan
 
 ```js
 db.orders.aggregate([
@@ -40,7 +44,9 @@ db.orders.aggregate([
 ])
 ```
 
-### Code snippet 3: Meratakan hasil
+### code snipet 3
+
+Meratakan hasil
 
 ```js
 db.orders.aggregate([
@@ -49,7 +55,9 @@ db.orders.aggregate([
 ])
 ```
 
-### Code snippet 4: Lookup dengan pipeline
+### code snipet 4
+
+Lookup dengan pipeline
 
 ```js
 db.movies.aggregate([
@@ -61,7 +69,9 @@ db.movies.aggregate([
 ])
 ```
 
-### Code snippet 5: Data tanpa pasangan
+### code snipet 5
+
+Data tanpa pasangan
 
 ```js
 db.customers.aggregate([
@@ -78,18 +88,16 @@ Pilih field yang ditampilkan agar data pribadi dari koleksi lain tidak ikut kelu
 
 Buat index pada `foreignField` agar join lebih cepat.
 
-## Specifications
-
+## Spesifications
 Hasil gabungan selalu berupa array.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | mongosh | Bisa dijalankan langsung |
 | MongoDB Atlas | Didukung |
 | Node.js Driver | Lewat `collection.aggregate()` |
 
-## Reference  
+## Reference
 
 - W3Schools. (n.d.). *MongoDB aggregation $lookup*. https://www.w3schools.com/mongodb/mongodb_aggregations_lookup.php
