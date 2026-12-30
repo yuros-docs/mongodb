@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 22:05:00 +0700
+date: 2026-12-28T22:05:00+07:00
 title: "Indexing/Search"
 group: MongoDB
 sorts: 63
-terms: programming
+terms: database
 owner: Agesti Rahmi Gusmita
 description: "Penjelasan Indexing/Search dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -81,4 +81,5 @@ Batasi field yang diindeks untuk pencarian dan ditampilkan ke pengguna.
 
 ## Reference
 
-- [W3Schools: Indexing/Search](https://www.w3schools.com/mongodb/mongodb_indexing_search.php)
+- W3Schools. (n.d.). *MongoDB indexing & search*. https://www.w3schools.com/mongodb/mongodb_indexing_search.php
+
