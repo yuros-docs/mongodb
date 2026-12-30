@@ -4,7 +4,7 @@ title: "Node.js Driver"
 group: MongoDB
 sorts: 67
 terms: database
-owner: Agesti Rahmi Gusmita 
+owner: Agesti Rahmi Gusmita
 description: "Penjelasan Node.js Driver dalam bahasa Indonesia beserta contoh kode"
 ---
 
@@ -23,7 +23,9 @@ description: "Penjelasan Node.js Driver dalam bahasa Indonesia beserta contoh ko
 
 ## Example
 
-### Code snippet 1: Koneksi dan findOne
+### code snipet 1
+
+Koneksi dan findOne
 
 ```js
 const { MongoClient } = require("mongodb");
@@ -40,7 +42,9 @@ async function run() {
 run().catch(console.error);
 ```
 
-### Code snippet 2: Mencari banyak data
+### code snipet 2
+
+Mencari banyak data
 
 ```js
 const { MongoClient } = require("mongodb");
@@ -58,7 +62,9 @@ async function run() {
 run().catch(console.error);
 ```
 
-### Code snippet 3: Menambah data
+### code snipet 3
+
+Menambah data
 
 ```js
 const { MongoClient } = require("mongodb");
@@ -76,7 +82,9 @@ async function run() {
 run().catch(console.error);
 ```
 
-### Code snippet 4: Mengubah data
+### code snipet 4
+
+Mengubah data
 
 ```js
 const { MongoClient } = require("mongodb");
@@ -93,7 +101,9 @@ async function run() {
 run().catch(console.error);
 ```
 
-### Code snippet 5: Menghapus data
+### code snipet 5
+
+Menghapus data
 
 ```js
 const { MongoClient } = require("mongodb");
@@ -118,12 +128,10 @@ Simpan connection string di environment variable dan batasi hak akses user datab
 
 Operasi bersifat asynchronous. Tutup koneksi dengan `client.close()` pada skrip sekali jalan.
 
-## Specifications
-
+## Spesifications
 Memerlukan Node.js dan paket `mongodb`.
 
-## Compatibility
-
+## Compability
 | Teknologi | Keterangan |
 |---|---|
 | Node.js | Didukung |
@@ -133,4 +141,3 @@ Memerlukan Node.js dan paket `mongodb`.
 ## Reference
 
 - W3Schools. (n.d.). *MongoDB Node.js database interaction*. https://www.w3schools.com/mongodb/mongodb_nodejs_connect_database.php
-
