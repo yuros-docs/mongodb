@@ -3,7 +3,7 @@ date: 2026-12-28 22:05:00 +0700
 title: "Charts"
 group: MongoDB
 sorts: 68
-terms: programming
+terms: database 
 owner: Agesti Rahmi Gusmita 
 description: "Penjelasan Charts dalam bahasa Indonesia beserta contoh kode"
 ---
@@ -90,4 +90,4 @@ Layanan di MongoDB Atlas.
 
 ## Reference
 
-- [W3Schools: Charts](https://www.w3schools.com/mongodb/mongodb_charts.php)
+- W3Schools. (n.d.). *MongoDB charts*. https://www.w3schools.com/mongodb/mongodb_charts.php
